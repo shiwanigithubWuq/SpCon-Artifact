@@ -1,0 +1,128 @@
+{
+  "TP": 0,
+  "FN": 0,
+  "TN": 0,
+  "FP": 4,
+  "precision": 0.0,
+  "recall": 0,
+  "f1": 0,
+  "accuracy": 0.0,
+  "details": [
+    {
+      "file": "negative/0x6954354a6c94b2d5c4d1b8e40b4bee1e0615d72e.sol",
+      "num_functions": 82,
+      "num_users": 1138,
+      "num_policies": 10,
+      "policies": [
+        "Policy#0: removeApprovedContractAddress setParticipateDailyLootContribution ownerOf -> participateDailyLootContribution via functions setParticipateDailyLootContribution",
+        "Policy#9: setGasRefundForClaimConsolationPrizeLoot -> gasRefundForClaimConsolationPrizeLoot via functions setGasRefundForClaimConsolationPrizeLoot",
+        "Policy#5: addApprovedContractAddress getParticipants setGasRefundForClaimLoot -> gasRefundForClaimLoot via functions setGasRefundForClaimLoot",
+        "Policy#8: tokensOf unpause claimLoot -> paused via functions unpause",
+        "Policy#2: setGasRefundForClaimLootWithConsolationPrize approveAll -> gasRefundForClaimLootWithConsolationPrize via functions setGasRefundForClaimLootWithConsolationPrize",
+        "Policy#7: setCOO div pause -> cooAddress via functions setCOO",
+        "Policy#1: mul setWithdrawalAddress takeOwnership tokenURI -> withdrawalAddress via functions setWithdrawalAddress",
+        "Policy#4: setCFO getConsolationPrizeTokenId -> cfoAddress via functions setCFO",
+        "Policy#6: constructWeaponTokenIdForWinner setParticipateFee -> participateFee via functions setParticipateFee",
+        "Policy#3: setCEO getLootClaimed -> ceoAddress via functions setCEO"
+      ],
+      "vulnerable_functions": [
+        "setGasRefundForClaimConsolationPrizeLoot",
+        "setGasRefundForClaimLoot",
+        "setGasRefundForClaimLootWithConsolationPrize",
+        "setCEO",
+        "setWithdrawalAddress",
+        "setCFO",
+        "setParticipateDailyLootContribution",
+        "unpause",
+        "setCOO",
+        "setParticipateFee"
+      ],
+      "is_vulnerable": true,
+      "spcon_vulnerable": true,
+      "slither_vulnerable": true,
+      "slither_issues": [
+        {
+          "function": "setCOO",
+          "issue": "events-access",
+          "description": "ContractAccessControl.setCOO(address) (negative/0x6954354a6c94b2d5c4d1b8e40b4bee1e0615d72e.sol#1493-"
+        },
+        {
+          "function": "setCFO",
+          "issue": "events-access",
+          "description": "ContractAccessControl.setCFO(address) (negative/0x6954354a6c94b2d5c4d1b8e40b4bee1e0615d72e.sol#1483-"
+        },
+        {
+          "function": "setCEO",
+          "issue": "events-access",
+          "description": "ContractAccessControl.setCEO(address) (negative/0x6954354a6c94b2d5c4d1b8e40b4bee1e0615d72e.sol#1473-"
+        }
+      ],
+      "ground_truth": "safe"
+    },
+    {
+      "file": "negative/0xc302cedd1be4fd7053147b9e298077d9392f7584.sol",
+      "num_functions": 19,
+      "num_users": 288,
+      "num_policies": 1,
+      "policies": [
+        "Policy#0: aliceClaimsPayment bobMakesErc20Deposit -> deposits via functions bobMakesErc20Deposit"
+      ],
+      "vulnerable_functions": [
+        "bobMakesErc20Deposit"
+      ],
+      "is_vulnerable": true,
+      "spcon_vulnerable": true,
+      "slither_vulnerable": false,
+      "slither_issues": [],
+      "ground_truth": "safe"
+    },
+    {
+      "file": "negative/0x240f9f86b1465bf1b8eb29bc88cbf65573dfdd97.sol",
+      "num_functions": 36,
+      "num_users": 522,
+      "num_policies": 3,
+      "policies": [
+        "Policy#0: getString set -> stringStorage via functions set",
+        "Policy#2: _setUpgradeabilityOwner -> __upgradeabilityOwner via functions _setUpgradeabilityOwner",
+        "Policy#1: setArray _upgradeTo -> stringArrayStorage via functions setArray"
+      ],
+      "vulnerable_functions": [
+        "_setUpgradeabilityOwner",
+        "set",
+        "setArray"
+      ],
+      "is_vulnerable": true,
+      "spcon_vulnerable": true,
+      "slither_vulnerable": false,
+      "slither_issues": [],
+      "ground_truth": "safe"
+    },
+    {
+      "file": "negative/0x2a605b89c3ddf839126daccd3fdaf6df8c18df76.sol",
+      "num_functions": 31,
+      "num_users": 445,
+      "num_policies": 0,
+      "policies": [],
+      "vulnerable_functions": [
+        "setCEO",
+        "setCOO"
+      ],
+      "is_vulnerable": true,
+      "spcon_vulnerable": false,
+      "slither_vulnerable": true,
+      "slither_issues": [
+        {
+          "function": "setCOO",
+          "issue": "events-access",
+          "description": "CryptoSocialMediaToken.setCOO(address) (negative/0x2a605b89c3ddf839126daccd3fdaf6df8c18df76.sol#529-"
+        },
+        {
+          "function": "setCEO",
+          "issue": "events-access",
+          "description": "CryptoSocialMediaToken.setCEO(address) (negative/0x2a605b89c3ddf839126daccd3fdaf6df8c18df76.sol#513-"
+        }
+      ],
+      "ground_truth": "safe"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+nohup: ignoring input
+
+============================================================
+EVALUATING POSITIVE FILES (Vulnerable contracts)
+============================================================
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/positive/0xd58132f2fbd65f02beee0626542e6ee059009ab4.sol
+    SpCon running... done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:True
+  Vulnerable functions: ['XBornID', 'distr', 'getTokens', 'transferOwnership']
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/positive/0x4c478ac32725872e30bca49957abc7dbb325cb21.sol
+    SpCon running... done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:True
+  Vulnerable functions: ['StateShift', 'masterFns', 'transferOwnership']
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/positive/0x403e518f21f5ce308085dcf6637758c61f92446a.sol
+    SpCon running... done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:False
+  Vulnerable functions: ['setTokenContract', 'addMeByRC', 'setAdvisorAddress', 'setWalletAddress', 'setRateContract', 'setAdv done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:True
+  Vulnerable functions: ['kill', 'transferOwnership']
+
+Analyzing: /DATA/ done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:True
+  Vulnerable functions: ['kill',  done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:True
+  Vulnerable functions: ['setManager', 'setController', 'reset', 'setDebug']
+
+========== done
+    Slither running... done
+  ✅ CORRECT - SpCon:True Slither:True
+  Vulnerable functions: ['setDebug', 'reset', 'setManager', 'setController']
+
+============================================================
+EVALUATING NEGATIVE FILES (Safe contracts)
+======================== done
+    Slither running... done
+  ✅ CORRECT - SpCon:False Slither:False
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/negative/0x51f835d5671dece76c3fd11d648d1da00f8aa206.sol
+    SpCon running... done
+    Slither running... done
+  ✅ CORRECT - SpCon:False Slither:False
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/negative/0x57f82f1bc6c6ab01ddd9476ddaddfee6f03d1932.sol
+    SpCon running... done
+    Slither running... done
+  ✅ CORRECT - SpCon:False Slither:False
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/negative/0x6954354a6c94b2d5c4d1b8e40b4bee1e0615d72e.sol
+    SpCon running... done
+    Slither running... done
+  ❌ FALSE ALARM - SpCon:True Slither:True
+  Flagged functions: ['setGasRefundForClaimConsolationPrizeLoot', 'setCFO', 'setGasRefundForClaimLoot', 'setParticipateFee', 'setGasRefundForClaimLootWithConsolationPrize', 'setWithdrawalAddress', 'pause', 'setParticipateDailyLootContribution', 'setCOO', 'setCEO']
+
+Analyzing: /DATA/maitri_2321cs03/SpCon-Artifact/negative/0xc302cedd1be4fd7053147b9e298077d9392f7584.sol
+    SpCon running... done
+    Slither running... done
+  ❌ FALSE ALARM - SpCon:True Slither:False
+  Flagged functions: ['bobMakesErc20Deposit']
+
+============================================================
+EVALUATION RESULTS
+============================================================
+
+True Positives  (correctly found vulnerable) : 4
+False Negatives (missed vulnerable)          : 1
+True Negatives  (correctly found safe)       : 3
+False Positives (wrongly flagged safe)       : 2
+
+Precision : 66.67%
+Recall    : 80.00%
+F1 Score  : 72.73%
+Accuracy  : 70.00%
+============================================================
+
+Detailed results saved to evaluation_results.json
+l    : 100.00%
+F1 Score  : 83.33%
+Accuracy  : 80.00%
+============================================================
+
+Detailed results saved to evaluation_results.json
